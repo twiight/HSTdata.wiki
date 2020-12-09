@@ -67,12 +67,12 @@ Then add these in your configure file (normally in the home directory, .zshrc or
 ##=====================================CRDS=====================================###
 export CRDS_SERVER_URL=https://hst-crds.stsci.edu   # or similar
 export CRDS_PATH=${HOME}/crds_cache
-export iref = ${CRDS_PATH}/references/hst/
-export jref = ${CRDS_PATH}/references/hst/
-export oref = ${CRDS_PATH}/references/hst/
-export lref = ${CRDS_PATH}/references/hst/
-export nref = ${CRDS_PATH}/references/hst/
-export uref = ${CRDS_PATH}/references/hst/
+export iref = ${CRDS_PATH}/references/hst/iref/
+export jref = ${CRDS_PATH}/references/hst/jref/
+export oref = ${CRDS_PATH}/references/hst/oref/
+export lref = ${CRDS_PATH}/references/hst/lref/
+export nref = ${CRDS_PATH}/references/hst/nref/
+export uref = ${CRDS_PATH}/references/hst/uref/
 ##==========================================================================###
 ```
 
