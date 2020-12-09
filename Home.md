@@ -66,14 +66,13 @@ Then add these in your configure file (normally in the home directory, .zshrc or
 ```Shell
 ##=====================================CRDS=====================================###
 export CRDS_SERVER_URL=https://hst-crds.stsci.edu   # or similar
-export CRDS_OBSERVATORY=hst
 export CRDS_PATH=${HOME}/crds_cache
-export iref = ${CRDS_PATH}/references/hst/iref/
-export jref = ${CRDS_PATH}/references/hst/jref/
-export oref = ${CRDS_PATH}/references/hst/oref/
-export lref = ${CRDS_PATH}/references/hst/lref/
-export nref = ${CRDS_PATH}/references/hst/nref/
-export uref = ${CRDS_PATH}/references/hst/uref/
+alias iref=$CRDS_PATH/references/hst/iref/
+alias jref=$CRDS_PATH/references/hst/jref/
+alias oref=$CRDS_PATH/references/hst/oref/
+alias lref=$CRDS_PATH/references/hst/lref/
+alias nref=$CRDS_PATH/references/hst/nref/
+alias uref=$CRDS_PATH/references/hst/uref/
 ##==========================================================================###
 ```
 
