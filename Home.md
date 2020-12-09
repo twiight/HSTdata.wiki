@@ -47,3 +47,33 @@ conda env list
 ```
 The one with * is your current activation
 
+
+# Configure CRDS(Calibration Reference Data System)
+
+if CRDS not installed (suspicious after Step1),
+```Shell
+conda activate astroconda
+pip install CRDS
+```
+
+Check by
+```Shell
+crds list --version
+```
+
+Then add these in your configure file (normally in the home directory, .zshrc or .bashrc)
+
+```Shell
+
+##=====================================CRDS=====================================###
+export CRDS_SERVER_URL=https://hst-crds.stsci.edu   # or similar
+export CRDS_PATH=${HOME}/crds_cache
+export iref = ${CRDS_PATH}/references/hst/
+export jref = ${CRDS_PATH}/references/hst/
+export oref = ${CRDS_PATH}/references/hst/
+export lref = ${CRDS_PATH}/references/hst/
+export nref = ${CRDS_PATH}/references/hst/
+export uref = ${CRDS_PATH}/references/hst/
+##==========================================================================###
+```
+
