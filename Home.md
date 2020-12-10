@@ -76,3 +76,6 @@ export uref=${CRDS_PATH}/references/hst/uref/
 ##==========================================================================###
 ```
 
+```Shell
+crds bestrefs --update-bestrefs --sync-references=1 --files *raw.fits
+```
