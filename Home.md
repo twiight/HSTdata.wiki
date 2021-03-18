@@ -81,13 +81,17 @@ export uref=${CRDS_PATH}/references/hst/uref/
 crds bestrefs --update-bestrefs --sync-references=1 --files *raw.fits
 ```
 
-# Calibration (take filter 01 as example)
+# Calibration (take filter 07 as example)
 ## get *flc/*flt file
 ```Python
 wfc3tools.calwf3('ibir07020_asn.fits')
 ```
-Or run by step
-```Python
-
-```
 ![截屏2021-03-18 上午10.26.04.png](https://i.loli.net/2021/03/18/2IYLkOGai3bVfd6.png)
+
+# Drizzle
+```Python
+tweakreg.TweakReg('*flc.fits',updatehdr=True,updatewcs=True,conv_width=3.5,threshold=30,peakmin=0,peakmax=20000)
+```
+```Python
+astrodrizzle.AstroDrizzle('ibir07*flc.fits',output='F547N',driz_sep_bits='64,32',driz_cr_corr=True,static=True,static_sig=10,final_bits='64,32')
+```
