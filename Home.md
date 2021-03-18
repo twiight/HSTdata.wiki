@@ -16,6 +16,7 @@ After installing, Check your ~/.bashrc (or ~/.zshrc) file to make sure `Anaconda
 It should be similar to the following:
 
 ```shell
+
 Mac:
 export PATH="$HOME/anaconda3/bin:$PATH"
 
@@ -79,3 +80,7 @@ export uref=${CRDS_PATH}/references/hst/uref/
 ```Shell
 crds bestrefs --update-bestrefs --sync-references=1 --files *raw.fits
 ```
+
+# Calibration (take filter 01 as example)
+## get *flc/*flt file
+`wfc3tools.calwf3('ibir07020_asn.fits')`
