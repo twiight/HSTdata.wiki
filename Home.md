@@ -83,4 +83,6 @@ crds bestrefs --update-bestrefs --sync-references=1 --files *raw.fits
 
 # Calibration (take filter 01 as example)
 ## get *flc/*flt file
-`wfc3tools.calwf3('ibir07020_asn.fits')`
+```Python
+wfc3tools.calwf3('ibir07020_asn.fits')
+```
