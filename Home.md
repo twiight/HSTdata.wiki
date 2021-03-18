@@ -86,3 +86,8 @@ crds bestrefs --update-bestrefs --sync-references=1 --files *raw.fits
 ```Python
 wfc3tools.calwf3('ibir07020_asn.fits')
 ```
+Or run by step
+```Python
+
+```
+![](![截屏2021-03-18 上午10.26.04.png](https://i.loli.net/2021/03/18/2IYLkOGai3bVfd6.png))
